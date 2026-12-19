@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sayanti Swarupa | Portfolio</title>
+<meta name="claude:search" content="A scrapbook-style personal portfolio for Sayanti Swarupa, a computer science graduate from NIT Rourkela who writes scripts, ads and poems, dances, and is starting in fashion. Click-through pages for writing, fashion, code and books, films and music, plus a night mode with darker nightshade colours. Resembles a digital journal or mood board.">
+<meta property="og:type" content="website"><meta property="og:title" content="Sayanti Swarupa | Portfolio"><meta property="og:description" content="Writing, fashion, code and a little dance. Projects, certificates and my CV."><meta property="og:image" content="https://sayanti754.github.io/portfolio/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://sayanti754.github.io/portfolio/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://sayanti754.github.io/portfolio/og.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Caveat:wght@500;700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#4a1030;--plum:#5e1a3c;--blush:#f6c9d0;--gold:#f2b134;--green:#1f6f5c;--sky:#3aa0e6;--paper:#fffaf5;--ink:#2a0e1c;
+--head:"Yeseva One",Georgia,serif;--hand:"Caveat","Comic Sans MS",cursive;--body:"Karla",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--maroon:#4a1030}}
+:root[data-theme="dark"]{--maroon:#4a1030}
+*{box-sizing:border-box}
+body{margin:0;background:var(--maroon);background-image:radial-gradient(circle at 20px 20px,rgba(246,201,208,.13) 3px,transparent 4px),radial-gradient(circle at 50px 50px,rgba(242,177,52,.12) 2px,transparent 3px);background-size:70px 70px;color:var(--paper);font:18px/1.55 var(--body)}
+h1,h2{font-family:var(--head);font-weight:400;margin:0}
+h1{font-size:clamp(40px,9vw,84px);line-height:1.02}
+h2{font-size:clamp(26px,5vw,38px);color:var(--gold);margin-bottom:14px}
+.hand{font-family:var(--hand);font-size:26px;line-height:1.2}
+a{color:inherit}
+.floaters{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.floaters span{position:absolute;font-size:34px;opacity:.22;animation:fl 14s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(-26px) rotate(12deg)}}
+main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:16px 18px 60px}
+section{margin:56px 0}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:center;padding-top:30px}
+.hero p{max-width:30em}
+.pol{background:#fff;padding:12px 12px 8px;box-shadow:0 8px 22px rgba(0,0,0,.4);color:var(--ink);display:inline-block;width:min(100%,290px);position:relative}
+.pol img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pol.t img{aspect-ratio:3/4}
+.pol figcaption{font-family:var(--hand);font-size:24px;text-align:center;padding-top:6px;line-height:1.1}
+.pol::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(242,177,52,.8);transform:rotate(-4deg)}
+.heropic{display:flex;justify-content:center;transform:rotate(3deg)}
+.wall{display:flex;flex-wrap:wrap;gap:30px;justify-content:center}
+.wall .pol:nth-child(1){transform:rotate(-4deg)}.wall .pol:nth-child(2){transform:rotate(3deg) translateY(14px)}.wall .pol:nth-child(3){transform:rotate(-2deg)}
+.board{position:relative;height:380px;border:3px dashed var(--blush);border-radius:18px;background:rgba(0,0,0,.14);overflow:hidden;touch-action:pan-y}
+.stk{position:absolute;background:var(--paper);color:var(--ink);border:4px solid #fff;border-radius:16px;padding:6px 12px 4px;text-align:center;box-shadow:0 5px 12px rgba(0,0,0,.4);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.stk b{display:block;font-size:34px;line-height:1.1}.stk i{font:600 22px var(--hand)}
+.stk.drag{cursor:grabbing;z-index:9;box-shadow:0 12px 20px rgba(0,0,0,.5)}
+.page{background:var(--paper);color:var(--ink);padding:26px 26px 22px 54px;border-radius:6px;box-shadow:0 8px 22px rgba(0,0,0,.4);background-image:repeating-linear-gradient(transparent 0,transparent 33px,#e9c7cf 34px);position:relative;max-width:640px;margin:0 auto;transform:rotate(-1deg)}
+.page::before{content:"";position:absolute;left:36px;top:0;bottom:0;width:2px;background:#ff6b81}
+.page h3{font:28px var(--hand);margin:0 0 6px;color:var(--plum)}.page p{font:26px/34px var(--hand);margin:0}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.note{background:var(--blush);color:var(--ink);padding:18px;border-radius:4px;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.note:nth-child(2){background:var(--gold);transform:rotate(1.5deg)}.note:nth-child(1){transform:rotate(-1.5deg)}.note:nth-child(3){background:#bfe6dc;transform:rotate(-1deg)}
+.note h3{font:28px var(--hand);margin:0 0 4px}.note p{margin:0;font-size:17px}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font:700 26px var(--hand);padding:6px 20px;border-radius:30px;text-decoration:none;border:3px solid #fff;box-shadow:0 5px 12px rgba(0,0,0,.35);margin:6px 8px 6px 0;cursor:pointer}
+.btn:hover{transform:rotate(-2deg) scale(1.04)}.btn:focus-visible{outline:4px solid var(--sky);outline-offset:3px}
+.btn.alt{background:var(--blush)}
+.music{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:6;display:flex;gap:8px}
+.music .btn{font-size:22px;margin:0}
+.cover{position:fixed;inset:0;z-index:10;background:var(--maroon);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .6s,visibility .6s}
+.cover.off{opacity:0;visibility:hidden}
+.cover h1{color:var(--gold)}.cover .hand{margin:10px 0 22px}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.heropic{order:-1}.board{height:420px}}
+@media (prefers-reduced-motion:reduce){.floaters span{animation:none}.cover{transition:none}}
+
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.door{background:var(--paper);color:var(--ink);border:4px solid #fff;border-radius:16px;padding:14px 16px;text-decoration:none;box-shadow:0 6px 14px rgba(0,0,0,.4);transform:rotate(-1.5deg);display:block}
+.door:nth-child(even){transform:rotate(1.5deg)}.door:hover{transform:rotate(0) scale(1.03)}.door:focus-visible{outline:4px solid var(--sky);outline-offset:3px}
+.door b{font-size:34px}.door h3{font:26px var(--hand);margin:0;color:var(--plum)}.door p{margin:0;font-size:16px}
+.panel{display:none;position:fixed;inset:0;z-index:8;overflow-y:auto;background-color:var(--maroon);background-image:radial-gradient(circle at 20px 20px,rgba(246,201,208,.13) 3px,transparent 4px);background-size:70px 70px;padding-top:env(safe-area-inset-top,0px)}
+.pin{max-width:960px;margin:0 auto;padding:18px 18px 90px}
+.poster{background:linear-gradient(160deg,#1a1030,#4a1030);border:4px solid #fff;padding:22px;border-radius:6px;box-shadow:0 8px 22px rgba(0,0,0,.45);color:#f1ebff}
+.poster h3{font:clamp(26px,5vw,38px) var(--head);color:var(--gold);margin:0}
+.story{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px}
+.fr{background:#120a1f;border:3px solid #fff;padding:12px;font-size:16px;line-height:1.4}.fr b{display:block;font:22px var(--hand);color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.chip{background:var(--paper);color:var(--ink);border:3px solid #fff;border-radius:30px;padding:6px 16px;text-decoration:none;font-weight:600;box-shadow:0 4px 10px rgba(0,0,0,.35)}.chip small{font-weight:400;opacity:.7}.chip:hover{background:var(--gold)}
+body.night{--maroon:#120a1f;--plum:#2a1448;--blush:#cdb8f5;--gold:#b98cff;--paper:#f1ebff;--ink:#1a1030;--sky:#8fb3ff}
+.music{flex-wrap:wrap;justify-content:flex-end}
+.ph{border:3px dashed var(--blush);border-radius:8px;padding:26px 34px;text-align:center;font:26px/1.3 var(--hand)}
+.puz label{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:8px 0}.puz input{font:20px var(--body);padding:6px 10px;border:3px solid #fff;border-radius:10px;width:9em;text-transform:uppercase;background:var(--paper);color:var(--ink)}.puz .ok{color:var(--gold);font-weight:700}
+.arena{position:relative;border:3px dashed var(--blush);border-radius:18px;background:rgba(0,0,0,.14);padding:14px 16px}
+.clue{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:8px 0}.clue span{flex:1 1 240px}
+.slot{flex:0 0 190px;min-height:48px;border:3px dashed var(--gold);border-radius:10px;display:flex;align-items:center;justify-content:center;font:20px var(--head);color:var(--gold)}
+.slot.ok{border-style:solid;background:rgba(242,177,52,.18)}.slot.no{border-color:#ff6b81;animation:sh .3s 2}@keyframes sh{50%{transform:translateX(6px)}}
+.stk{z-index:3}
+.heropic{position:relative;padding-top:64px}.heropic .pol{padding-bottom:22px}
+.tag{position:absolute;top:0;left:4%;display:flex;flex-direction:column;align-items:flex-start;color:var(--gold)}.tag .hand{font-size:32px}.tag svg{margin-left:34px}
+.proj{background:var(--paper);color:var(--ink);border-radius:6px;padding:22px;margin-bottom:24px;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.proj h3{font:30px var(--hand);color:var(--plum);margin:0}.proj .meta{font-size:15px;opacity:.75;margin:0 0 4px}.proj h4{font:700 16px var(--body);color:var(--plum);margin:14px 0 2px}
+.proj p,.proj li{font-size:17px;margin:0 0 4px}.proj ul{margin:4px 0 0;padding-left:20px}
+.edu .sc{font:44px var(--head);color:var(--plum)}.edu .sc small{font-size:16px}.edu p{margin:0 0 4px;font-size:17px}
+.note .chips{margin-top:8px}.note .chip{box-shadow:none;border-width:2px;font-size:15px;padding:3px 11px}
+.heropic{padding-top:0}.heropic .pol{padding-bottom:8px}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:22px}.dg .pol{width:100%}.dg .pol img{aspect-ratio:4/3;object-fit:cover}.dg .wide{grid-column:1/-1}.dg .wide img{aspect-ratio:16/9}
+.dg .pol:nth-child(odd){transform:rotate(-1.5deg)}.dg .pol:nth-child(even){transform:rotate(1.5deg)}
+.emb{display:flex;gap:18px;align-items:center}.emb img{width:104px;height:104px;border-radius:50%;object-fit:cover;background:#000;border:4px solid var(--gold);flex:none}.emb p{margin:0}
+@media (max-width:560px){.dg{grid-template-columns:1fr}.emb{flex-direction:column;align-items:flex-start}}
+.sch{display:block;width:100%;height:auto}.pol:has(.sch){padding:12px}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:11;background:var(--maroon)}
+.menu{position:sticky;top:env(safe-area-inset-top,0px);z-index:4;display:flex;gap:22px;overflow-x:auto;white-space:nowrap;margin:0 -18px;padding:10px 18px;background:var(--maroon);border-bottom:2px dashed var(--blush);font:28px var(--hand)}
+.menu a{text-decoration:none;color:var(--paper)}.menu a:hover{color:var(--gold)}.menu a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+html{scroll-behavior:auto;scroll-padding-top:0}
+.menu{position:static;margin:0;padding:6px 0;background:none;border:0;justify-content:flex-end;gap:18px;font:16px var(--body);opacity:.75;overflow:visible}.menu a{color:var(--blush)}
+.hero{align-items:start}.heropic{margin-top:28px}
+@media (max-width:720px){.heropic{margin-top:0}}
+.panel.open{display:block}
+.hero{align-items:center}.heropic{margin-top:0;padding-top:0}
+@media (max-width:720px){
+ .hero{grid-template-columns:1.25fr .85fr;gap:14px;align-items:start;padding-top:10px}.heropic{order:0}
+ .hero h1{font-size:34px}.hero p{font-size:16px;line-height:1.45}.hero .hand{font-size:21px}
+ .heropic .pol{width:100%;padding:7px 7px 3px}.heropic .pol figcaption{font-size:18px}
+ .wall{gap:10px;flex-wrap:wrap}.wall .pol{width:31%;padding:6px 6px 2px}.wall .pol figcaption{font-size:16px;padding-top:3px}
+ .pol::before{width:46px;height:14px;margin-left:-23px;top:-7px}
+ .wall .pol:nth-child(2){transform:rotate(3deg) translateY(6px)}
+}
+@media (max-width:720px){
+ .hero{grid-template-columns:1.3fr .8fr;column-gap:14px;row-gap:0}
+ .hero>div:first-child{display:contents}
+ .hero>div:first-child>*{grid-column:1/-1}
+ .hero>div:first-child>*:nth-child(-n+3){grid-column:1}
+ .hero>div:first-child>.btn{justify-self:start;margin-top:8px}
+ .heropic{grid-column:2;grid-row:1/4;align-self:start}
+ .hero>div:first-child>p:nth-child(4){margin-top:14px}
+}
+.intro{margin:-20px auto 0;max-width:780px}.intro p{margin:0;font-size:19px;line-height:1.65;border-left:4px solid var(--gold);padding-left:18px}
+@media (max-width:720px){
+ .hero{grid-template-columns:1.2fr .9fr;gap:14px;align-items:center;padding-top:10px}
+ .hero>div:first-child{display:block}
+ .hero>div:first-child>*{grid-column:auto}
+ .heropic{grid-column:auto;grid-row:auto;align-self:center}
+ .hero .btn{margin:6px 6px 0 0;padding:4px 14px;font-size:22px}
+ .intro{margin-top:6px}.intro p{font-size:17px}
+ .wall.roll{flex-wrap:nowrap;justify-content:center;gap:0;padding:0 4%}
+ .wall.roll .pol{width:38%;margin-left:-5%;padding:8px 8px 3px}
+ .wall.roll .pol:first-child{margin-left:0}
+ .wall.roll .pol figcaption{font-size:17px}
+}
+.wall.roll{flex-wrap:nowrap;gap:2%;justify-content:center}.wall.roll .pol{width:min(290px,31%)}
+@media (max-width:720px){
+ .hero{align-items:start}
+ .hero .hand{font-size:19px}.hero p{font-size:15px}
+ .wall.roll{gap:0}
+}
+@media (max-width:720px){.heropic{align-self:start}}
+.cover .btn{margin:0 6px 6px 0}
+@media (max-width:720px){.wall.roll{flex-wrap:nowrap!important;gap:2%!important;justify-content:center;padding:0!important}.wall.roll .pol{width:31%!important;margin-left:0!important;padding:6px 6px 2px!important}.wall.roll .pol figcaption{font-size:15px!important}}
+.cvimg{position:relative;max-width:820px;margin:18px auto 0;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.4);line-height:0}.cvimg img{width:100%;height:auto;display:block}.cvimg a{position:absolute;display:block}.cvimg a:focus-visible{outline:3px solid var(--sky)}
+.cvpage{background:#fffaf5;color:#2a0e1c;max-width:820px;margin:18px auto 0;padding:30px 32px;border-radius:6px;box-shadow:0 8px 22px rgba(0,0,0,.4);font-size:16px;line-height:1.5}
+.cvpage h1{font:clamp(28px,5vw,38px) var(--head);color:#2a0e1c;text-align:center;margin:0}.cvc{text-align:center;margin:6px 0 4px;font-size:15px}.cvc a{color:#5e1a3c}
+.cvpage h2{font:700 17px var(--body);color:#5e1a3c;border-bottom:1px solid #5e1a3c;margin:20px 0 8px;padding-bottom:2px}
+.cvr{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.cvr b{font-weight:700}.cvr span{text-align:right}
+.cvpage ul{margin:4px 0 10px;padding-left:20px}.cvpage li{margin:2px 0}.cvpage p{margin:6px 0}
+</style>
+</head>
+<body>
+<div class="cover" id="cover"><div><h1>Sayanti’s portfolio</h1><p class="hand">A little about me, and a lot of what I make.</p><button class="btn" id="open">Tap to open</button><p class="hand" style="margin-top:20px;font-size:22px;opacity:.85">Welcome in. Take your time and look around.</p></div></div>
+
+
+<div class="floaters" aria-hidden="true"><span style="left:6%;top:12%">🪷</span><span style="left:88%;top:8%">🎸</span><span style="left:12%;top:62%">👗</span><span style="left:80%;top:46%">🔔</span><span style="left:46%;top:84%">✍️</span><span style="left:92%;top:82%">☕</span><span style="left:30%;top:30%;animation-delay:-5s">🌸</span><span style="left:64%;top:70%;animation-delay:-8s">🎶</span></div>
+<main id="home">
+
+<section class="hero">
+ <div>
+  <p class="hand" style="color:var(--blush)">hello, hello! I’m</p>
+  <h1>Sayanti Swarupa</h1>
+  <p class="hand" style="color:var(--gold);margin:12px 0">Computer science graduate. Writer. Dancer. I build things, tell stories, and keep learning.</p>
+  <p class="hand" style="color:var(--blush)">22, from Odisha. B.Tech in Computer Science, NIT Rourkela. Fuelled by chai, curiosity and an unreasonable number of browser tabs.</p><p class="hand" style="color:var(--gold)">Open to roles in tech, content and writing.</p>
+  <a class="btn" href="#skills">See my skills</a><a class="btn alt" href="#writing">Read my writing</a>
+ </div>
+ <div class="heropic"><figure class="pol" style="margin:0"><img src="img/p01.jpg" alt="Sayanti smiling in a window seat at golden hour"><figcaption>that’s me</figcaption></figure></div>
+</section>
+<section class="intro"><p>I’ve always been curious about what lies beyond what I already know. A computer science graduate, I’ve explored web development, machine learning, writing and storytelling, while spending years learning and performing Odissi. My interests have taken me across quite different worlds, and I’ve enjoyed finding my way around each of them. I love learning things from scratch, getting into the details and turning ideas into something tangible. I don’t believe in being limited by what I can do today; there’s always something new to figure out, and I’m usually curious enough to give it a shot.</p></section>
+
+<section>
+ <h2>Pages from my camera roll</h2>
+ <div class="wall roll">
+  <figure class="pol t" style="margin:0"><img src="img/p02.jpg" alt="Sayanti leaning on a railing under a pink dusk sky" style="aspect-ratio:1/1"><figcaption>pink sky, long walk</figcaption></figure>
+  <figure class="pol t" style="margin:0"><img src="img/p03.jpg" alt="Sayanti receiving her degree on the convocation stage"><figcaption>convocation 2026!</figcaption></figure>
+  <figure class="pol t" style="margin:0"><img src="img/p04.jpg" alt="Sayanti holding her degree in front of the NIT Rourkela building"><figcaption>degree in hand</figcaption></figure>
+ </div>
+</section>
+
+
+
+<section>
+ <h2>What I can do</h2>
+ <div class="notes">
+  <div class="note"><h3>Web apps</h3><p>I turn dense rules into working software: React, TypeScript, Node and PostgreSQL, with an API, a database and tests behind it.</p></div>
+  <div class="note"><h3>Machine learning</h3><p>I teach machines to listen. A heart-sound classifier with about 97% cross-validation accuracy, and EEG experiments that read emotion from brain signals.</p></div>
+  <div class="note"><h3>Writing and content</h3><p>A pilot episode, a perfume ad, and the promotion and outreach for a whole cultural fest. I like stories that stay with you.</p></div>
+  <div class="note"><h3>Organising</h3><p>Every rupee of every dance-club event, tracked and accounted for in Excel.</p></div>
+ </div>
+ <p style="margin-top:16px"><a class="btn" href="#skills">All skills and certificates</a></p>
+</section>
+<section>
+ <h2>Step inside</h2>
+ <div class="doors">
+  <a class="door" href="#code"><b>💻</b><h3>Code and research</h3><p>Rules into software, sound into data</p></a>
+  <a class="door" href="#skills"><b>🧰</b><h3>Skills and certificates</h3><p>What I work with</p></a>
+  <a class="door" href="#writing"><b>✍️</b><h3>Writing</h3><p>Stories with a shadow</p></a>
+  <a class="door" href="#education"><b>🎓</b><h3>Education</h3><p>From Cuttack to Rourkela</p></a>
+  <a class="door" href="#fashion"><b>👗</b><h3>Fashion: chapter one</h3><p>Style, starting now</p></a>
+  <a class="door" href="#beyond"><b>📚</b><h3>Beyond work</h3><p>Teaching, dancing, reading, listening</p></a>
+ </div>
+</section>
+<section>
+ <h2>Things I’m made of</h2>
+ <p class="hand" style="margin-bottom:8px">A small puzzle: drag each sticker to the clue it belongs to. A few are decoys, because I like a plot twist.</p>
+ <div class="arena" id="arena"><div class="clues"><div class="clue" data-k="chai" data-a="CHAI"><span>A hot drink I can’t live without (4 letters)</span><div class="slot"></div></div><div class="clue" data-k="ghungroo" data-a="GHUNGROO"><span>The bells dancers tie around their ankles (8 letters)</span><div class="slot"></div></div><div class="clue" data-k="poetry" data-a="POETRY"><span>What I write when my heart is full (6 letters)</span><div class="slot"></div></div><div class="clue" data-k="guitar" data-a="GUITAR"><span>An instrument with six strings (6 letters)</span><div class="slot"></div></div><div class="clue" data-k="odissi" data-a="ODISSI"><span>The classical dance form of Odisha, my home state (6 letters)</span><div class="slot"></div></div></div><div id="tray"></div><div class="stk" data-k="odissi" style="transform:rotate(-6deg)"><b>💃</b><i>Odissi</i></div><div class="stk" data-k="ghungroo" style="transform:rotate(5deg)"><b>🔔</b><i>ghungroo</i></div><div class="stk" data-k="guitar" style="transform:rotate(4deg)"><b>🎸</b><i>guitar</i></div><div class="stk" data-k="fashion" style="transform:rotate(-5deg)"><b>👗</b><i>fashion</i></div><div class="stk" data-k="poetry" style="transform:rotate(3deg)"><b>✍️</b><i>poetry</i></div><div class="stk" data-k="chai" style="transform:rotate(-3deg)"><b>☕</b><i>chai</i></div><div class="stk" data-k="code" style="transform:rotate(6deg)"><b>💻</b><i>code</i></div><div class="stk" data-k="music" style="transform:rotate(-4deg)"><b>🎶</b><i>music</i></div></div>
+ <p class="hand" id="win" style="margin-top:10px"></p>
+</section>
+<section id="hello" style="text-align:center">
+ <h2>Let’s talk</h2>
+ <p>Writing, content, fashion, or something you think I’d be good at? I’d love to hear it, and I promise to reply faster than I finish my to-read pile.</p><p>Have work that needs a curious mind? Send it over. Think it’s something I can’t do? Even better. Bring on the challenge. I’ll come back with questions, a plan, and probably chai.</p>
+ <a class="btn" href="mailto:sayantiswarupa@gmail.com">Email me</a><a class="btn alt" href="https://linkedin.com/in/Sayantiswarupa" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="#cv">My CV</a>
+</section>
+</main>
+<div class="panel" id="writing"><div class="pin"><a class="btn alt" href="#home">← back</a>
+ <h2 style="margin-top:18px">Writing</h2><p>I like stories where the surface is gentle and something darker moves underneath.</p>
+ <div class="poster"><h3>Nightshade</h3><p class="hand">Episode 1: “Quiet Grass”. Pilot opening, draft 1.</p>
+  <p>In a snowbound Slovenian town, a gentle wife grows herbs, hums while she cooks, and keeps a secret even she doesn’t know. When a cruel police sergeant turns up dead, the only clue is one word carved on his chest.</p>
+  <p class="hand">“She lifts the lid on a pot. Steam. She smiles at it, the way you smile at something that will never disappoint you.”</p>
+  <a class="btn" href="mailto:sayantiswarupa@gmail.com?subject=Nightshade%20script">Ask for the full script</a></div>
+ <div class="poster" style="margin-top:28px"><h3>L’Ombre: Everything Else Washes Off</h3><p class="hand">A 45-second dark perfume ad.</p>
+  <div class="story"><div class="fr"><b>0–10s</b>She scrubs her hands. The water turns deep purple-red.</div><div class="fr"><b>10–20s</b>He hugs her. For a second, she stays still.</div><div class="fr"><b>20–30s</b>“You smell so nice.”</div><div class="fr"><b>30–36s</b>Over his shoulder, she smiles. Slow and strange.</div><div class="fr"><b>36–41s</b>A thin purple-red ring in the white sink.</div><div class="fr"><b>41–45s</b>“Everything else washes off.”</div></div></div>
+ <p style="text-align:center;margin-top:20px"><a class="btn" href="https://app.notion.com/p/436b0d58566c81939d7ff9af6b10c88f" target="_blank" rel="noopener">More on Notion</a></p>
+</div></div>
+
+<div class="panel" id="fashion"><div class="pin"><a class="btn alt" href="#home">← back</a>
+ <h2 style="margin-top:18px">Fashion: chapter one</h2>
+ <p>I haven’t designed anything yet, and I won’t pretend I have. This is the first page of my fashion story: what I wear, what I notice, what I want to learn. So far my only critic is the mirror, and it’s kind. A mood board and my first sketches are next.</p><p>Here’s what I believe so far: style should suit you more than it follows the trend. What’s trending won’t flatter every body type, and the best outfit is the one that fits you.</p>
+ <div class="wall" style="margin-top:30px"><figure class="pol t" style="margin:0"><img src="img/p05.jpg" alt="Sayanti sitting on stone steps in a maroon jacket"><figcaption>jacket weather</figcaption></figure><figure class="pol t" style="margin:0"><img src="img/p06.jpg" alt="Sayanti sitting by the water at night"><figcaption>by the water, after dark</figcaption></figure><figure class="pol t" style="margin:0"><img src="img/p07.jpg" alt="Sayanti laughing in a pink embroidered saree"><figcaption>saree, mid-laugh</figcaption></figure><figure class="pol t" style="margin:0"><img src="img/p08.jpg" alt="Sayanti posing in a pink embroidered saree"><figcaption>saree, peace sign</figcaption></figure><figure class="pol t" style="margin:0"><img src="img/p09.jpg" alt="Hair with a white bow, in black and white"><figcaption>a bow for the braid</figcaption></figure></div>
+</div></div>
+
+<div class="panel" id="code"><div class="pin"><a class="btn alt" href="#home">← back</a><h2 style="margin-top:18px">Code and research</h2><div class="proj"><h3>FuelEU Maritime Compliance Platform</h3><p class="hand" style="margin:0;color:var(--plum)">I read an EU regulation so you don’t have to.</p><p class="meta">Full-stack web app. React, TypeScript, Node.js, Express, PostgreSQL, TailwindCSS, Jest</p><h4>The problem</h4><p>Ships have to report their greenhouse gas emissions under an EU regulation (2023/1805, FuelEU Maritime). The rules are long and detailed, and the reports must be ready for an audit.</p><h4>What I built</h4><p>A dashboard that tracks a ship’s emissions and compliance balance, and handles banking and pooling of surplus.</p><h4>How I did it</h4><ul><li>Turned the regulation into a REST API covering 8 business use cases (banking, pooling, compliance balance), using hexagonal (ports and adapters) architecture.</li><li>Designed a PostgreSQL database with 5 tables that enforce the rules of Article 20 (banking) and Article 21 (pooling).</li><li>Wrote unit, integration and frontend tests with Jest and React Testing Library.</li></ul><p style="margin-top:12px"><a class="btn" href="https://github.com/Sayanti754/FuelEU-Maritime-Compliance-Platform" target="_blank" rel="noopener">See it on GitHub</a></p></div><div class="proj"><h3>Heartify Pro: AI-powered heart sound classification</h3><p class="meta">Research project. Python, Scikit-learn, Librosa, Flask, HTML/CSS/JS, Llama API</p><h4>The problem</h4><p>Heart sound recordings can help screen for cardiac disease. I wanted a system that does that screening automatically.</p><h4>What I built</h4><p>An end-to-end system: it extracts features from heart sound recordings, sorts them into five categories, writes a report, and has a voice assistant prototype (using Llama) that explains the result.</p><h4>How I did it</h4><ul><li>Extracted MFCC acoustic features from the recordings with Librosa.</li><li>Compared KNN, SVM and Random Forest classifiers and reached about 97% cross-validation accuracy.</li><li>Checked how robust the system is using synthetic-data evaluation.</li></ul><p style="margin-top:12px">The code is private. I’m happy to walk you through it.</p></div><div class="proj"><h3>EEG-based emotion recognition</h3><p class="meta">Research internship, CSE Dept., NIT Rourkela, May–Jul 2025, under Prof. P. M. Khillar</p><h4>The problem</h4><p>Can brain signals tell us how someone feels?</p><h4>What I built</h4><p>A pipeline that classifies emotions from EEG signals, written up in a structured technical report.</p><h4>How I did it</h4><ul><li>Cleaned the signals with bandpass filtering, artifact removal and feature scaling.</li><li>Extracted alpha, beta and gamma band power features.</li><li>Compared SVM, Random Forest and KNN using accuracy and F1-score.</li><li>Documented the method, experiment setup and results.</li></ul></div></div></div>
+<div class="panel" id="education"><div class="pin"><a class="btn alt" href="#home">← back</a><h2 style="margin-top:18px">Education</h2><div class="notes"><a class="note edu" href="#nit" style="text-decoration:none;color:var(--ink);display:block"><div class="sc">6.66<small>/10 CGPA</small></div><h3>NIT Rourkela</h3><p>B.Tech, Computer Science and Engineering. Nov 2022 – Jul 2026. Rourkela, Odisha</p><p><b>First Class</b></p><p class="hand">see photos →</p></a><a class="note edu" href="#dpsk" style="text-decoration:none;color:var(--ink);display:block"><div class="sc">65%</div><h3>DPS Kalinga</h3><p>Class XII, CBSE, Science (PCM). May 2022. Adhalia, Nakhara, Odisha</p><p class="hand">see more →</p></a><a class="note edu" href="#dav" style="text-decoration:none;color:var(--ink);display:block"><div class="sc">85%</div><h3>DAV Public School, CDA</h3><p>Class X, CBSE. May 2020. Cuttack, Odisha</p><p class="hand">see more →</p></a></div><h2 style="margin-top:30px">What I studied</h2><div class="chips"><span class="chip">Data Structures and Algorithms</span><span class="chip">Database Management Systems</span><span class="chip">Operating Systems</span><span class="chip">Object Oriented Programming</span><span class="chip">Computer Networks</span><span class="chip">Design and Analysis of Algorithms</span></div></div></div>
+<div class="panel" id="nit"><div class="pin"><a class="btn alt" href="#education">← back</a><h2 style="margin-top:18px">NIT Rourkela</h2><p>B.Tech in Computer Science and Engineering, Nov 2022 – Jul 2026. CGPA 6.66/10, First Class.</p><p>Four years of algorithms, databases and operating systems, and of learning how to learn. Four years of “I’ll start tomorrow,” followed by a whole semester squeezed into one midnight before the exam. Fest preparations that ran into the small hours, and friends who made every one of them feel like a festival of its own. I couldn’t count the memories, and I wouldn’t want to.</p><p>NIT Rourkela taught me engineering. It also taught me to look wider: to try new things, to build, to stay curious beyond the syllabus. Somewhere between the late nights and the laughter, it shaped who I am.</p><div class="dg"><figure class="pol wide" style="margin:0"><img style="aspect-ratio:1.94/1" src="img/p10.jpg" alt="The main building of NIT Rourkela"><figcaption>the main building</figcaption></figure><figure class="pol " style="margin:0;grid-column:1/-1;justify-self:center;max-width:340px"><img src="img/p11.jpg" alt="The Department of Computer Science and Engineering at NIT Rourkela"><figcaption>Computer Science and Engineering</figcaption></figure></div></div></div>
+<div class="panel" id="dpsk"><div class="pin"><a class="btn alt" href="#education">← back</a><h2 style="margin-top:18px">DPS Kalinga</h2><p>Class XII, CBSE, Science (PCM). May 2022, with 65%. Adhalia, Nakhara, Odisha.</p><p>My time here happened in the middle of COVID, so I never got the classroom days or the corridor friendships. What I got was a screen, a syllabus and one big exam. I gave my Class XII exams here, and that’s the whole story. Some chapters of life are short. This was one of them.</p><div class="dg"><figure class="pol wide" style="margin:0"><img style="aspect-ratio:2.4/1" src="img/p12.jpg" alt="The DPS Kalinga campus"><figcaption>DPS Kalinga</figcaption></figure><figure class="pol " style="margin:0;grid-column:1/-1;justify-self:center;max-width:340px"><img src="img/p13.jpg" alt="The entrance of the DPS Kalinga building"><figcaption>the entrance</figcaption></figure></div></div></div>
+<div class="panel" id="dav"><div class="pin"><a class="btn alt" href="#education">← back</a><h2 style="margin-top:18px">DAV Public School, CDA</h2><p>Class X, CBSE. May 2020, with 85%. Cuttack, Odisha.</p><p>If my life were a house, this is where the foundation was poured: how I learn, how I treat people, what it feels like to be curious. Everything I’ve done since stands on it. I walked in as a child and walked out as the first draft of me.</p><div class="dg"><figure class="pol " style="margin:0"><img src="img/p14.jpg" alt="The statue and courtyard at the DAV Public School campus"><figcaption>DAV Public School, CDA</figcaption></figure><figure class="pol " style="margin:0"><img src="img/p15.jpg" alt="A school block at the DAV Public School campus"><figcaption>the school block</figcaption></figure></div></div></div>
+<div class="panel" id="odissi"><div class="pin"><a class="btn alt" href="#beyond">← back</a><h2 style="margin-top:18px">Odissi</h2><p>I started dancing at four, and Odissi has been with me ever since. My ghungroo and I go way back.</p><p>Yes, I can dance and debug. Not at the same time.</p><div class="dg"><figure class="pol" style="margin:0"><img style="aspect-ratio:3/4" src="img/p16.jpg" alt="Sayanti in Odissi costume and jewellery"><figcaption>Odissi, in full costume</figcaption></figure><figure class="pol" style="margin:0"><img style="aspect-ratio:3/4" src="img/p17.jpg" alt="Sayanti mid-step in an Odissi pose"><figcaption>mid-step</figcaption></figure><figure class="pol" style="margin:0;grid-column:1/-1;justify-self:center;max-width:340px"><img style="aspect-ratio:3/4" src="img/p18.jpg" alt="Sayanti with arms raised, glancing sideways"><figcaption>arms up, eyes sideways</figcaption></figure></div></div></div>
+<div class="panel" id="cv"><div class="pin"><a class="btn alt" href="#home">← back</a><div class="cvimg"><img src="img/p19.jpg" alt="Sayanti Swarupa, CV: education, projects, research experience, leadership, technical skills and certifications"><a href="mailto:sayantiswarupa@gmail.com" target="_blank" rel="noopener" aria-label="CV link" style="left:23.68%;top:5.89%;width:21.83%;height:1.81%"></a><a href="https://www.linkedin.com/in/Sayantiswarupa" target="_blank" rel="noopener" aria-label="CV link" style="left:46.81%;top:5.89%;width:25.32%;height:1.81%"></a><a href="https://github.com/Sayanti754" target="_blank" rel="noopener" aria-label="CV link" style="left:73.44%;top:5.89%;width:18.86%;height:1.81%"></a><a href="https://github.com/Sayanti754/FuelEU-Maritime-Compliance-Platform" target="_blank" rel="noopener" aria-label="CV link" style="left:89.88%;top:31.74%;width:5.46%;height:1.96%"></a><a href="https://drive.google.com/file/d/1jGH_iVS3vjZpzEyRBEknn82MvZp8CyHQ/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="CV link" style="left:28.19%;top:59.12%;width:9.0%;height:1.96%"></a><a href="https://drive.google.com/file/d/1H9s6Gd9tsWwa33vc_jywGEycO7DkQKYG/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="CV link" style="left:86.89%;top:95.15%;width:8.45%;height:1.48%"></a></div></div></div>
+<div class="panel" id="nature"><div class="pin"><a class="btn alt" href="#beyond">← back</a><h2 style="margin-top:18px">Nature</h2><p>I love nature: green things, long walks and open skies. It’s the kind of therapy that doesn’t send a bill.</p><div class="chips"><span class="chip">🌿 greenery</span><span class="chip">🌅 sunsets</span><span class="chip">🚶 slow walks</span></div></div></div>
+<div class="panel" id="skills"><div class="pin"><a class="btn alt" href="#home">← back</a><h2 style="margin-top:18px">Skills</h2><p><a class="btn" href="#cv">View my CV</a></p><div class="notes sk"><div class="note"><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">SQL</span></div></div><div class="note"><h3>Web and backend</h3><div class="chips"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">PostgreSQL</span><span class="chip">TailwindCSS</span><span class="chip">Jest</span></div></div><div class="note"><h3>Data and machine learning</h3><div class="chips"><span class="chip">Scikit-learn</span><span class="chip">Librosa (MFCC)</span><span class="chip">Model benchmarking</span><span class="chip">Cross-validation</span><span class="chip">EEG signal processing</span></div></div><div class="note"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">Microsoft Excel</span></div></div><div class="note"><h3>Writing and content</h3><div class="chips"><span class="chip">Scriptwriting</span><span class="chip">Ad concepts</span><span class="chip">Promotional content</span><span class="chip">Outreach strategy</span><span class="chip">Technical reports</span></div></div><div class="note"><h3>Working style</h3><div class="chips"><span class="chip">Learns by doing</span><span class="chip">Adapts quickly</span><span class="chip">Hard-working</span></div></div></div><h2 style="margin-top:34px">Certificates</h2><div class="notes"><div class="note"><h3>Data Analysis with Python</h3><p>IBM</p></div><div class="note"><h3>Research internship</h3><p>EEG-based emotion recognition. CSE Dept., NIT Rourkela, 2025.</p></div></div></div></div>
+
+<div class="panel" id="beyond"><div class="pin"><a class="btn alt" href="#home">← back</a>
+ <h2 style="margin-top:18px">Beyond work</h2><p>The parts of me that don’t fit on a CV. Pick a door.</p>
+ <div class="doors">
+  <a class="door" href="#aasra"><b>🧡</b><h3>Aasra</h3><p>Teaching children</p></a>
+  <a class="door" href="#odissi"><b>🪷</b><h3>Odissi</h3><p>Dancing since four</p></a>
+  <a class="door" href="#dance"><b>💃</b><h3>Nrityunjay</h3><p>Dance club</p></a>
+  <a class="door" href="#reading"><b>📖</b><h3>Reading</h3><p>A page a day</p></a>
+  <a class="door" href="#watching"><b>🎬</b><h3>Watching</h3><p>Films and shows</p></a>
+  <a class="door" href="#food"><b>🍲</b><h3>Food</h3><p>Soul food</p></a>
+  <a class="door" href="#nature"><b>🌿</b><h3>Nature</h3><p>Green, quiet, and free</p></a>
+  <a class="door" href="#tunes"><b>🎧</b><h3>Music</h3><p>On repeat</p></a>
+ </div></div></div>
+<div class="panel" id="aasra"><div class="pin"><a class="btn alt" href="#beyond">← back</a><h2 style="margin-top:18px">Aasra</h2><p>Aasra is our college’s social service club. We go to children in less privileged areas and teach them. Small classrooms, big laughter. Best feedback form I’ve ever had: giggles.</p><div class="dg"><figure class="pol " style="margin:0"><img src="img/p20.jpg" alt="Sayanti holding a toddler at an Aasra visit"><figcaption>Aasra days</figcaption></figure><figure class="pol " style="margin:0"><img src="img/p21.jpg" alt="Sayanti sitting on the floor with children"><figcaption>with my little students</figcaption></figure><figure class="pol wide" style="margin:0"><img src="img/p22.jpg" alt="A selfie with four smiling children"><figcaption>four smiles, one frame</figcaption></figure></div></div></div>
+<div class="panel" id="dance"><div class="pin"><a class="btn alt" href="#beyond">← back</a><h2 style="margin-top:18px">Nrityunjay</h2><div class="emb"><img src="img/p23.jpg" alt="The Nataraja, the dance club emblem"><p>Nrityunjay is the dance club at NIT Rourkela. I kept its accounts as treasurer in 2024–25, and for Nritrustsav’25, our annual cultural fest, I was on the core content team and led the promotion and outreach.</p></div><div class="dg" style="margin-top:20px"><figure class="pol wide" style="margin:0"><img src="img/p24.jpg" alt="Six members of the dance club sitting together"><figcaption>the crew</figcaption></figure><figure class="pol" style="margin:0"><img src="img/p25.jpg" alt="Three club members smiling in a selfie"><figcaption>selfie break</figcaption></figure><figure class="pol" style="margin:0"><img src="img/p26.jpg" alt="Three club members leaning in for a selfie"><figcaption>three of us</figcaption></figure></div></div></div>
+<div class="panel" id="reading"><div class="pin"><a class="btn alt" href="#beyond">← back</a><h2 style="margin-top:18px">Reading</h2><p>One page a day, no matter what. Some days it’s a whole chapter, some days a single page, and that’s enough.</p><div class='chips'><span class='chip'>The Kite Runner</span><span class='chip'>A Thousand Splendid Suns</span><span class='chip'>The Midnight Library</span><span class='chip'>Maybe You Should Talk to Someone</span><span class='chip'>I Want to Die but I Want to Eat Tteokbokki</span><span class='chip'>Norwegian Wood</span><span class='chip'>Kafka on the Shore</span><span class='chip'>Atomic Habits</span></div><p style='margin-top:14px'>Waiting for me: more Murakami, very patiently.</p><p>My books live everywhere except a shelf.</p></div></div>
+<div class="panel" id="watching"><div class="pin"><a class="btn alt" href="#beyond">← back</a><h2 style="margin-top:18px">Watching</h2><p>Stories I come back to. Tap one to watch the trailer.</p><div class='chips'><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Julie+%26+Julia+trailer">Julie & Julia</a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Last+Holiday+trailer">Last Holiday</a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Mean+Girls+trailer">Mean Girls</a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Legally+Blonde+trailer">Legally Blonde</a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Gilmore+Girls+trailer">Gilmore Girls</a></div><p style='margin-top:14px'>I admire Satyajit Ray for the way he worked, and actors who choose quality over quantity: Irrfan Khan, Ian McKellen and Emma Thompson.</p></div></div>
+<div class="panel" id="food"><div class="pin"><a class="btn alt" href="#beyond">← back</a><h2 style="margin-top:18px">Food</h2><p>Food is comfort. A bowl of curd rice, something warm and soupy, and the day slows down. Beyond comfort, a good meal is one of my deepest satisfactions. Plans can change. Lunch cannot.</p><div class="chips"><span class="chip">🍚 curd rice</span><span class="chip">🍲 anything soupy</span></div></div></div>
+<div class="panel" id="tunes"><div class="pin"><a class="btn alt" href="#beyond">← back</a><h2 style="margin-top:18px">Music</h2><p>Music takes the stress away. Arijit Singh is my top pick, and Sufi is a close second.</p><h3 class='hand' style='margin:16px 0 0'>Arijit Singh</h3><div class='chips'><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Tum+Hi+Ho+Aashiqui+2">▶ Tum Hi Ho <small>Aashiqui 2</small></a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Channa+Mereya+Ae+Dil+Hai+Mushkil">▶ Channa Mereya <small>Ae Dil Hai Mushkil</small></a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Kesariya+Brahmastra">▶ Kesariya <small>Brahmastra</small></a></div><h3 class='hand' style='margin:16px 0 0'>On repeat</h3><div class='chips'><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Jiya+Re+Jab+Tak+Hai+Jaan">▶ Jiya Re <small>Jab Tak Hai Jaan</small></a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Ishq+Hai+Mismatched">▶ Ishq Hai <small>Mismatched</small></a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Permission+to+Dance+BTS">▶ Permission to Dance <small>BTS</small></a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Filter+Jimin">▶ Filter <small>Jimin</small></a><a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=You+Belong+With+Me+Taylor+Swift">▶ You Belong With Me <small>Taylor Swift</small></a></div></div></div>
+
+
+
+<div class="music"><button class="btn" id="nt" aria-label="Switch night mode">🌙 night</button></div>
+
+<script>
+var SONG_URL=""; // paste a YouTube/Spotify link to add a "my song" button
+if(SONG_URL){var a=document.createElement("a");a.className="btn";a.href=SONG_URL;a.target="_blank";a.rel="noopener";a.textContent="♫ my song";document.querySelector(".music").prepend(a)}
+/* draggable stickers */
+var z=1;[].forEach.call(document.querySelectorAll(".stk"),function(s){var ox,oy;
+ s.addEventListener("pointerdown",function(e){s.setPointerCapture(e.pointerId);var r=s.getBoundingClientRect();ox=e.clientX-r.left;oy=e.clientY-r.top;s.classList.add("drag");s.style.zIndex=++z});
+ s.addEventListener("pointermove",function(e){if(!s.classList.contains("drag"))return;var b=s.parentNode.getBoundingClientRect();
+  var x=Math.max(0,Math.min(b.width-s.offsetWidth,e.clientX-b.left-ox)),y=Math.max(0,Math.min(b.height-s.offsetHeight,e.clientY-b.top-oy));s.style.left=x+"px";s.style.top=y+"px"});
+ ["pointerup","pointercancel"].forEach(function(n){s.addEventListener(n,function(){s.classList.remove("drag");if(n==="pointerup"&&window.dropCheck)window.dropCheck(s)})})});
+document.getElementById("open").onclick=function(){document.getElementById("cover").className="cover off";window.scrollTo(0,0)};
+var fl=document.querySelectorAll(".floaters span"),day=[].map.call(fl,function(x){return x.textContent}),nite=["🥀","🕯️","🌙","🦉","🖤","🌿","🕸️","✨"];
+document.getElementById("nt").onclick=function(){var n=document.body.classList.toggle("night");this.textContent=n?"☀️ day":"🌙 night";[].forEach.call(fl,function(x,i){x.textContent=n?nite[i%nite.length]:day[i]})};
+
+var dn=0;
+function lay(){var ar=document.getElementById("arena"),st=[].slice.call(ar.querySelectorAll(".stk")),t0=ar.querySelector(".clues").offsetHeight+30,cols=Math.max(2,Math.floor(ar.clientWidth/125)),rows=Math.ceil(st.length/cols);
+ document.getElementById("tray").style.height=(rows*112+10)+"px";
+ st.forEach(function(e,i){if(e.dataset.done)return;var l=8+(i%cols)*((ar.clientWidth-24)/cols),t=t0+Math.floor(i/cols)*112;e.style.left=l+"px";e.style.top=t+"px";e._h=[l,t]})}
+function back(e){e.style.transition="left .4s,top .4s";e.style.left=e._h[0]+"px";e.style.top=e._h[1]+"px";setTimeout(function(){e.style.transition=""},450)}
+window.dropCheck=function(e){var r=e.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
+ [].some.call(document.querySelectorAll(".clue"),function(c){var sl=c.querySelector(".slot"),q=sl.getBoundingClientRect();
+  if(x>q.left-14&&x<q.right+14&&y>q.top-14&&y<q.bottom+14){
+   if(!c.dataset.done&&e.dataset.k===c.dataset.k){c.dataset.done=1;e.dataset.done=1;e.style.display="none";sl.className="slot ok";sl.textContent=e.querySelector("b").textContent+" "+c.dataset.a;
+    if(++dn===5)document.getElementById("win").textContent="You solved me. Now you know a little. ☕🔔✍️🎸💃"}
+   else{sl.classList.add("no");setTimeout(function(){sl.classList.remove("no")},700);back(e)}
+   return true}})};
+lay();window.addEventListener("resize",lay);if(document.fonts)document.fonts.ready.then(lay);
+
+var homeY=0,openId="";
+function showPanel(id){openId=id;[].forEach.call(document.querySelectorAll(".panel"),function(p){var o=p.id===id;if(o&&!p.classList.contains("open"))p.scrollTop=0;p.classList.toggle("open",o)})}
+function toHome(){showPanel("");var y=homeY;window.scrollTo(0,y);requestAnimationFrame(function(){window.scrollTo(0,y)});setTimeout(function(){window.scrollTo(0,y)},60)}
+function go(id){if(!openId)homeY=window.pageYOffset||document.documentElement.scrollTop||0;showPanel(id);try{history.pushState(null,"","#"+id)}catch(x){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^=\"#\"]");if(!a)return;var id=a.getAttribute("href").slice(1);e.preventDefault();
+ if(id==="home"||id===""){toHome();try{history.replaceState(null,"",location.pathname+location.search)}catch(x){}return}
+ go(id)});
+window.addEventListener("popstate",function(){var id=location.hash.slice(1);if(id)showPanel(id);else toHome()});
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+try{history.replaceState(null,"",location.pathname+location.search)}catch(x){}
+showPanel("");window.scrollTo(0,0);
+window.addEventListener("pageshow",function(e){if(e.persisted&&!openId)window.scrollTo(0,homeY)});
+</script>
+</body>
+</html>
